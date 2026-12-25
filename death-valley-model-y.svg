@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="726" viewBox="0 0 1140 726" role="img" aria-labelledby="t desc">
+<title id="t">死亡谷自驾，东进西出</title>
+<desc id="desc">12月25日从 Pahrump 经 Saddle West、Dante’s View、Zabriskie Point、Furnace Creek、Harmony、Golden Canyon、Badwater Basin 到 Beatty 约168英里。次日从 Beatty 经沙丘和 Father Crowley 到 Lone Pine 约115英里。示意图不按比例。</desc>
+<style>text{font-family:"Helvetica Neue","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#1c3043;font-size:20px;font-weight:550} .small{font-size:17px;fill:#475e72;font-weight:450}.station{font-size:24px;fill:#00735d;font-weight:700}.mile{font-size:18px;font-weight:600} .route{stroke-linecap:round;stroke-linejoin:round;fill:none}</style>
+<defs><g id="charger"><circle r="21" fill="#00735d" stroke="white" stroke-width="3"/><path d="M2 -14 L-10 2 H-2 L-4 14 L10 -3 H2 Z" fill="white"/></g>
+<g id="tip"><path d="M-7 -8L7 0 -7 8Z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/></g></defs>
+<rect width="1140" height="726" rx="19" fill="#f9fbfc"/>
+<text x="35" y="48" style="font-size:30px;font-weight:700">死亡谷自驾   /   东进西出</text>
+<text x="1102" y="47" class="small" text-anchor="end">2026.12.25 – 26　·　示意图，非等比例</text>
+<rect x="0" y="70" width="1140" height="55" fill="#edf2f6"/>
+<path stroke="#175fc1" stroke-width="7" d="M36 97h41"/><text x="89" y="104" class="mile">12/25　168 mi</text>
+<path stroke="#374b5e" stroke-width="7" d="M249 97h41"/><text x="303" y="104" class="mile">12/26　115 mi</text>
+<use href="#charger" transform="translate(505 97) scale(.74)"/><text x="530" y="104" class="mile">Tesla 超充</text>
+<path stroke="#687888" stroke-width="4" stroke-dasharray="7 5" d="M705 97h39"/><text x="757" y="104" class="mile">可选土路</text>
+<path stroke="#b63832" stroke-width="5" stroke-dasharray="7 5" d="M925 97h39"/><text x="979" y="104" class="mile">封路</text>
+<g class="route">
+<path d="M1040 192 H788 L670 226 H85" stroke="#374b5e" stroke-width="8"/>
+<path d="M465 226 V305" stroke="#687888" stroke-width="4.5" stroke-dasharray="7 7"/>
+<path d="M1040 205 H788 L619 335 H351 V399 H714 L813 451 H1052 M714 399 V597 M351 399 V597" stroke="#175fc1" stroke-width="8"/>
+<path d="M351 597 V671" stroke="#b63832" stroke-width="5" stroke-dasharray="7 7"/>
+<path d="M340 657l22 22m0-22-22 22" stroke="#b63832" stroke-width="5"/>
+</g>
+<use href="#tip" transform="translate(908 192) rotate(180)" fill="#374b5e"/>
+<use href="#tip" transform="translate(737 207) rotate(164)" fill="#374b5e"/>
+<use href="#tip" transform="translate(547 226) rotate(180)" fill="#374b5e"/>
+<use href="#tip" transform="translate(363 226) rotate(180)" fill="#374b5e"/>
+<use href="#tip" transform="translate(166 226) rotate(180)" fill="#374b5e"/>
+<use href="#tip" transform="translate(928 451) rotate(180)" fill="#175fc1"/>
+<use href="#tip" transform="translate(766 426) rotate(208)" fill="#175fc1"/>
+<use href="#tip" transform="translate(714 469) rotate(90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(714 535) rotate(-90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(632 399) rotate(180)" fill="#175fc1"/>
+<use href="#tip" transform="translate(418 399) rotate(180)" fill="#175fc1"/>
+<use href="#tip" transform="translate(351 430) rotate(90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(351 455) rotate(-90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(351 528) rotate(90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(351 560) rotate(-90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(351 358) rotate(90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(351 381) rotate(-90)" fill="#175fc1"/>
+<use href="#tip" transform="translate(465 335) rotate(0)" fill="#175fc1"/>
+<use href="#tip" transform="translate(700 273) rotate(-38)" fill="#175fc1"/>
+<use href="#tip" transform="translate(909 205) rotate(0)" fill="#175fc1"/>
+<use href="#charger" transform="translate(85 226)"/><text x="85" y="192" class="station" text-anchor="middle" style="">Lone Pine</text>
+<text x="85" y="275" class="small" text-anchor="middle" style="">16 桩 · 250 kW</text>
+<use href="#charger" transform="translate(1040 199)"/><text x="1040" y="165" class="station" text-anchor="middle" style="">Beatty</text>
+<text x="1040" y="248" class="small" text-anchor="middle" style="">8 桩 · 150 kW</text>
+<use href="#charger" transform="translate(1052 451)"/><text x="1052" y="417" class="station" text-anchor="middle" style="">Pahrump</text>
+<text x="1052" y="500" class="small" text-anchor="middle" style="">12 桩 · 325 kW</text>
+<circle cx="251" cy="226" r="8" fill="white" stroke="#374b5e" stroke-width="4"/>
+<text x="251" y="199" class="" text-anchor="middle" style="">Father Crowley</text>
+<text x="251" y="267" class="small" text-anchor="middle" style="">CA-190</text>
+<circle cx="465" cy="226" r="8" fill="white" stroke="#374b5e" stroke-width="4"/>
+<text x="465" y="199" class="" text-anchor="middle" style="">Stovepipe Wells</text>
+<circle cx="465" cy="305" r="6" fill="white" stroke="#687888" stroke-width="4"/>
+<text x="448" y="298" class="small" text-anchor="end" style="">Mosaic Canyon</text>
+<text x="448" y="320" class="small" text-anchor="end" style="">单程 2.3 mi</text>
+<circle cx="624" cy="226" r="8" fill="white" stroke="#374b5e" stroke-width="4"/>
+<text x="624" y="199" class="" text-anchor="middle" style="">Mesquite 沙丘</text>
+<text x="624" y="261" class="small" text-anchor="middle" style="">日出</text>
+<text x="837" y="166" class="small" text-anchor="middle" style="">Daylight Pass Rd</text>
+<text x="748" y="304" class="small" text-anchor="middle" style="">Beatty Rd</text>
+<circle cx="351" cy="335" r="6" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="330" y="342" class="" text-anchor="end" style="">③ Furnace Creek + Harmony</text>
+<circle cx="351" cy="399" r="6" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="330" y="405" class="small" text-anchor="end" style="">Badwater Rd 岔口</text>
+<circle cx="531" cy="399" r="8" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="531" y="381" class="" text-anchor="middle" style="">② Zabriskie Point</text>
+<text x="531" y="435" class="small" text-anchor="middle" style="">09:40</text>
+<circle cx="714" cy="399" r="6" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="755" y="378" class="small" text-anchor="middle" style="">CA-190</text>
+<circle cx="813" cy="451" r="6" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="837" y="493" class="small" text-anchor="middle" style="">Death Valley Jct.</text>
+<text x="924" y="432" class="small" text-anchor="middle" style="">Bell Vista Ave</text>
+<circle cx="714" cy="597" r="8" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="714" y="635" class="" text-anchor="middle" style="">① Dante’s View</text>
+<text x="714" y="665" class="small" text-anchor="middle" style="">08:30 · 原路下山</text>
+<circle cx="351" cy="480" r="8" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="330" y="487" class="" text-anchor="end" style="">④ Golden Canyon</text>
+<circle cx="351" cy="597" r="8" fill="white" stroke="#175fc1" stroke-width="4"/>
+<text x="330" y="604" class="" text-anchor="end" style="">⑤ Badwater Basin</text>
+<text x="381" y="555" class="small" text-anchor="start" style="">Badwater Rd</text>
+<text x="382" y="603" class="small" text-anchor="start" style="">日落 · 北侧进出</text>
+<text x="329" y="676" class="" text-anchor="end" style="fill:#b63832">往 Shoshone 南段</text>
+<text x="1078" y="590" class="small" text-anchor="end" style="fill:#00735d;font-weight:600">前晚在 Pahrump 充电</text>
+<text x="1078" y="619" class="small" text-anchor="end" style="">园内无快充</text>
+<text x="1078" y="648" class="small" text-anchor="end" style="">站点功率为标称上限</text>
+</svg>
